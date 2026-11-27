@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Assets\background.png" />
+    <None Remove="Assets\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Prism.DryIoc" Version="8.1.97" />
+    <PackageReference Include="System.IO.Ports" Version="6.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Converter\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DMSkin.Core">
+      <HintPath>Packages\DMSkin.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DMSkin.WPF">
+      <HintPath>Packages\DMSkin.WPF.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DMSkin.WPF.AntDesign">
+      <HintPath>Packages\DMSkin.WPF.AntDesign.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="MaterialDesignColors">
+      <HintPath>Packages\MaterialDesignColors.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="MaterialDesignThemes.Wpf">
+      <HintPath>Packages\MaterialDesignThemes.Wpf.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\background.png" />
+    <Resource Include="Assets\logo.png" />
+  </ItemGroup>
+</Project>

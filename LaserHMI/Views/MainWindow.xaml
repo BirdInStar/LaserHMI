@@ -1,0 +1,133 @@
+﻿<Window x:Class="LaserHMI.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        xmlns:prism="http://prismlibrary.com/"
+        xmlns:views="clr-namespace:LaserHMI.Views"
+        xmlns:vm="clr-namespace:LaserHMI.ViewModels"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:controls="clr-namespace:DMSkin.WPF.Controls;assembly=DMSkin.WPF"
+        prism:ViewModelLocator.AutoWireViewModel="True" WindowStartupLocation="CenterOwner"
+        WindowStyle="None" ResizeMode="NoResize" WindowState="Maximized"
+        Title="{Binding Title}" Height="800" Width="1200" Background="{DynamicResource AppBackgroundBrush}">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisConverter"/>
+        <DataTemplate DataType="{x:Type vm:WorkAreaViewModel}">
+            <views:FirstPage DataContext="{Binding DataContext, RelativeSource={RelativeSource AncestorType=Window}}"/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:ParamSettingViewModel}">
+            <views:ParamSettingView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type sys:String}">
+            <TextBlock Text="{Binding}" FontSize="24" Foreground="Gray" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </DataTemplate>
+
+        <Style x:Key="MenuListBoxItemStyle" TargetType="ListBoxItem">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+            <Setter Property="Margin" Value="10,2"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border x:Name="Bd" Background="Transparent" CornerRadius="8" Padding="10">
+                            <ContentPresenter />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource MenuHoverBrush}"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource MenuSelectedBrush}"/>
+                                <Setter Property="TextElement.Foreground" Value="{DynamicResource MenuSelectedForegroundBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="WindowButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="40"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border" Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="#E53935"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+    
+    <Border BorderBrush="LightGray" BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto" MinHeight="75"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid Background="{DynamicResource ThemePrimaryBrush}" Grid.ColumnSpan="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Grid.Column="0" Source="/Assets/logo.png" 
+                    Width="150" Height="50" 
+                    HorizontalAlignment="Left" VerticalAlignment="Center" 
+                    Margin="20,0,0,0" Stretch="Uniform" />
+
+                <TextBlock Grid.Column="1" Text="{Binding MainPageTitle}" 
+                    FontSize="26" FontWeight="Bold" Foreground="White"
+                    HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" 
+                    HorizontalAlignment="Right" VerticalAlignment="Center" 
+                    Margin="0,0,10,0">
+                    <Button Content="—" Style="{StaticResource WindowButtonStyle}" Click="BtnMinimize_Click"/>
+                    <Button Content="✕" Style="{StaticResource WindowButtonStyle}" Click="BtnClose_Click"/>
+                </StackPanel>
+            </Grid>
+
+            <Grid HorizontalAlignment="Stretch" Grid.Row="1" Background="{DynamicResource MenuBackgroundBrush}">
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <ListBox ItemsSource="{Binding MenuList}" 
+                             SelectedItem="{Binding SelectedMenu}"
+                             ItemContainerStyle="{StaticResource MenuListBoxItemStyle}"
+                             Background="Transparent" BorderThickness="0">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="{Binding Icon}" Width="20" Height="20" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{Binding Title}" FontSize="14" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </ScrollViewer>
+            </Grid>
+
+            <Grid Grid.Row="1" Grid.Column="1">
+                <Grid Grid.Row="1" Background="{DynamicResource PanelBackgroundBrush}">
+                    <ContentControl Content="{Binding CurrentPage}"/>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Border>
+
+</Window>

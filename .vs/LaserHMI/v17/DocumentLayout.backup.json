@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS2022_Code\\LaserHMI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\views\\paramsettingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\views\\paramsettingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\views\\firstpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\views\\firstpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\iconnectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\iconnectionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\loginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\loginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\menuitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\menuitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\parametermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\parametermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\serialconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\serialconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\models\\tcpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\models\\tcpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\communicationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\communicationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\icommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\icommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\ifetchlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\ifetchlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\tcpcommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\tcpcommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\serialcommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\serialcommunicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\services\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\services\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\alarmlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\alarmlogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\lasercontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\lasercontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\connectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\connectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\motioncontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\motioncontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|d:\\vs2022_code\\laserhmi\\laserhmi\\viewmodels\\paramsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{580453B8-9F80-4530-8A19-6108F1DFE16C}|LaserHMI\\LaserHMI.csproj|solutionrelative:laserhmi\\viewmodels\\paramsettingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstPage.xaml",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Views\\FirstPage.xaml",
+              "RelativeDocumentMoniker": "LaserHMI\\Views\\FirstPage.xaml",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Views\\FirstPage.xaml",
+              "RelativeToolTip": "LaserHMI\\Views\\FirstPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T04:23:58.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParamSettingView.xaml",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Views\\ParamSettingView.xaml",
+              "RelativeDocumentMoniker": "LaserHMI\\Views\\ParamSettingView.xaml",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Views\\ParamSettingView.xaml",
+              "RelativeToolTip": "LaserHMI\\Views\\ParamSettingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T04:23:56.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\App.xaml",
+              "RelativeDocumentMoniker": "LaserHMI\\App.xaml",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\App.xaml",
+              "RelativeToolTip": "LaserHMI\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-27T04:21:41.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IConnectionConfig.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\IConnectionConfig.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\IConnectionConfig.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\IConnectionConfig.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\IConnectionConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:36.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogInfo.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\LogInfo.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\LogInfo.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\LogInfo.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\LogInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:34.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuItemModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\MenuItemModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\MenuItemModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\MenuItemModel.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\MenuItemModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:33.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ParameterModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\ParameterModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\ParameterModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\ParameterModel.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\ParameterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:30.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SerialConfig.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\SerialConfig.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\SerialConfig.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\SerialConfig.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\SerialConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:24.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TcpConfig.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\TcpConfig.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Models\\TcpConfig.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Models\\TcpConfig.cs",
+              "RelativeToolTip": "LaserHMI\\Models\\TcpConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:21:21.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CommunicationManager.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\CommunicationManager.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\CommunicationManager.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\CommunicationManager.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\CommunicationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvyoAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:20:49.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICommunicationService.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\ICommunicationService.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\ICommunicationService.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\ICommunicationService.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\ICommunicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:20:46.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IFetchLog.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\IFetchLog.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\IFetchLog.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\IFetchLog.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\IFetchLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:20:44.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SerialCommunicationService.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\SerialCommunicationService.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\SerialCommunicationService.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\SerialCommunicationService.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\SerialCommunicationService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwH4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:19:58.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TcpCommunicationService.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\TcpCommunicationService.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\TcpCommunicationService.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\TcpCommunicationService.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\TcpCommunicationService.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAgwGYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:19:06.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\Services\\ThemeManager.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\Services\\ThemeManager.cs",
+              "RelativeToolTip": "LaserHMI\\Services\\ThemeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:18:54.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AlarmLogViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\AlarmLogViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\AlarmLogViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\AlarmLogViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\AlarmLogViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:17:24.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConnectionViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\ConnectionViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\ConnectionViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\ConnectionViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\ConnectionViewModel.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAuwE0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:16:36.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LaserControlViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\LaserControlViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\LaserControlViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\LaserControlViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\LaserControlViewModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwEIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:15:56.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:14:58.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MotionControlViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\MotionControlViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\MotionControlViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\MotionControlViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\MotionControlViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:14:43.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ParamSettingViewModel.cs",
+              "DocumentMoniker": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\ParamSettingViewModel.cs",
+              "RelativeDocumentMoniker": "LaserHMI\\ViewModels\\ParamSettingViewModel.cs",
+              "ToolTip": "D:\\VS2022_Code\\LaserHMI\\LaserHMI\\ViewModels\\ParamSettingViewModel.cs",
+              "RelativeToolTip": "LaserHMI\\ViewModels\\ParamSettingViewModel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T04:13:40.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
